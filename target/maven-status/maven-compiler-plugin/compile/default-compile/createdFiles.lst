@@ -1,0 +1,3 @@
+poly\entity\User.class
+poly\test\UserTest.class
+poly\dao\UserManager.class
